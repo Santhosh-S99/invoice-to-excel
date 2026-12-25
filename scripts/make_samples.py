@@ -128,7 +128,7 @@ def draw(inv: dict, path: Path) -> None:
         y -= 18
 
     c.setFont("Helvetica-Oblique", 8)
-    c.drawString(50, 50, "Sample invoice for a software demo. All names and figures are fictional.")
+    c.drawString(50, 50, "Sample invoice. All names and figures are fictional.")
     c.save()
 
 
