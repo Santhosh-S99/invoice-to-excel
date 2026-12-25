@@ -83,7 +83,7 @@ def main():
     d.text((tx, note_y + 90), "is marked for a person to check.", font=font(REG, 30), fill=INK)
     d.rectangle((tx, note_y + 150, tx + 40, note_y + 180), fill=YELLOW)
     d.text((tx + 55, note_y + 148), "= needs review", font=font(REG, 28), fill=(209, 213, 219))
-    d.text((140, 1120), "Demo project  |  Santhosh Kumar S, AI/ML Engineer", font=font(BOLD, 30), fill=ACCENT)
+    d.text((140, 1120), "Santhosh Kumar S  |  AI/ML Engineer", font=font(BOLD, 30), fill=ACCENT)
     cover.save(ROOT / "docs" / "cover.png")
 
     # Output picture: invoices + review list
